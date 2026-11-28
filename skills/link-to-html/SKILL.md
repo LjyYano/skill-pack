@@ -1,6 +1,6 @@
 ---
 name: link-to-html
-description: Use when the user provides a podcast/video/article URL or an existing Obsidian note (.md) and wants a self-contained HTML viewer page generated. Produces a Podwise-inspired single-file HTML with sidebar, episode header, 6 tabs (Summary, Mindmap, Transcript, Keywords, Highlights, Shownotes), dark/light theme, and markmap mindmap rendering.
+description: Use when the user provides a podcast/video/article URL or an existing Obsidian note (.md) and wants a self-contained single-file HTML viewer page generated (Podwise-style, with tabs and mindmap). Triggers on "生成 HTML 页面", "make an HTML viewer".
 ---
 
 # Podcast Note → HTML Viewer

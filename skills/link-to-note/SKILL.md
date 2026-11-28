@@ -1,6 +1,6 @@
 ---
 name: link-to-note
-description: Use when the user provides a YouTube, Bilibili, Apple Podcasts, Xiaoyuzhou (小宇宙), or any yt-dlp-compatible URL and wants it summarized into a rich Obsidian note. Videos with auto-captions use the subtitle path (free, no ASR call). Audio URLs and videos without subtitles use DashScope paraformer-v2 ASR with sentence-level timestamps. Produces Summary + Takeaways + Mindmap + Chapters + Highlights + Transcript (no speaker labels). Shownotes section rendered only when the source has structured shownotes (typical for podcasts).
+description: Use when the user provides a YouTube, Bilibili, Apple Podcasts, Xiaoyuzhou (小宇宙), or any yt-dlp-compatible URL and wants it summarized into a rich Obsidian note (Summary, Takeaways, Mindmap, Chapters, Highlights, Transcript). Handles videos with auto-captions and audio-only sources via ASR. Triggers on "转成笔记", "总结这个视频/播客".
 ---
 
 # Link → Obsidian Note
